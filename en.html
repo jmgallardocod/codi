@@ -29,12 +29,12 @@
 </nav></aside>
 <article>
 <p>CODI apps display data from your Garmin device. The developer does not receive your metrics, coordinates or API keys through the apps.</p>
-<p>If you enable OpenWeatherMap in Macizo or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
+<p>If you enable OpenWeatherMap in Wheel Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
 <p>CODI is a personal project by <strong>jmgallardo</strong>, a Connect IQ developer. The apps do not create their own accounts, sell information or include ads or tracking tools.</p>
 <section id="aplicaciones">
 <h2>What each app uses</h2>
-<nav class="shortcuts" aria-label="Go to an app"><a href="#macizo">Macizo</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#mtb">MTB Iberia</a></nav>
-<h3 id="macizo">Macizo CODI</h3>
+<nav class="shortcuts" aria-label="Go to an app"><a href="#wheel">Wheel Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#mtb">MTB Iberia</a></nav>
+<h3 id="wheel">Wheel Codi</h3>
 <p>The watch face uses the time, date, battery level, alarm status, notification count, altitude, sunrise, sunset and weather. Depending on your settings, it displays activity, heart rate, resting heart rate, sleep, stress, Body Battery and blood oxygen. It can show a city you enter, the name of the Garmin weather observation location or a place name from OpenWeatherMap.</p>
 <h3 id="meridian">Meridian CODI</h3>
 <p>This watch face displays the time, date, battery level, steps, daily goal and Garmin weather. It uses sunrise and sunset to distinguish day from night. The watch face does not query external services.</p>
@@ -48,7 +48,7 @@
 <section id="owm">
 <h2>When location is shared</h2>
 <p>Garmin is the default weather provider. Optional requests to OpenWeatherMap (OWM) use HTTPS. OWM receives your API key to authenticate the request and coordinates to provide the requested information. Rounding reduces precision, but the location can still identify a specific area.</p>
-<h3>Macizo</h3>
+<h3>Wheel Codi</h3>
 <p>If you select OWM for weather or choose “Ciudad (OWM)”, the watch face reads the last available position and rounds latitude and longitude to three decimal places. It does not activate GPS. It can request a place name, current conditions and a forecast. Weather updates default to 30 minutes. You can choose 15, 30, 60 or 120 minutes. The city option also works with Garmin weather.</p>
 <h3>MTB Iberia</h3>
 <p>With a key configured, the data field can request weather while the activity timer is running and a usable GPS position is available. It rounds coordinates to two decimal places. Successive requests may reveal your movement during a ride.</p>
@@ -57,9 +57,9 @@
 <section id="control">
 <h2>Settings, retention and deletion</h2>
 <p>Preferences and your API key are kept in Connect IQ settings or on your device, depending on where you enter them. CODI does not keep copies on a developer server.</p>
-<h3>Turn off OWM in Macizo</h3>
+<h3>Turn off OWM in Wheel Codi</h3>
 <p>Select Garmin as the weather provider and change the option above the clock to something other than “Ciudad (OWM)”. Turning off both features removes the position and results stored by the watch face. To remove the key as well, choose “Clave OWM” → “Borrar clave” on the watch.</p>
-<p>Macizo retains your selected view, data fields and any city you enter manually. While OWM is enabled, it replaces the previous position and recent results without building a route history. You can change the fixed city in settings.</p>
+<p>Wheel Codi retains your selected view, data fields and any city you enter manually. While OWM is enabled, it replaces the previous position and recent results without building a route history. You can change the fixed city in settings.</p>
 <h3>Turn off OWM in MTB Iberia</h3>
 <p>Clear the key in the data field settings and save your changes. The reference time zone remains a preference. The field temporarily stores the rounded position and time of a pending request. The background task deletes the request when it reads it and discards requests more than 90 seconds old.</p>
 <p>You can uninstall an app to stop its access to your device. Disabling an app does not erase information already processed by Garmin or OWM through their own services.</p>
