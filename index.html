@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Política de privacidad · CODI para Garmin Connect IQ</title>
+<meta name="description" content="Cómo usan tus datos las esferas y los campos de datos CODI, qué información sale del dispositivo y cómo desactivar OpenWeatherMap.">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="stylesheet" href="codi.css">
+</head>
+<body>
+<header id="inicio"><div class="wrap">
+<div class="top">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 48 32"><path d="M4 28 15 10l5 6L28 3l16 25Z" fill="none" stroke="#ff8440" stroke-width="4" stroke-linejoin="round"/></svg>CODI</div>
+<nav class="lang" aria-label="Idioma"><strong>Español</strong><a href="en.html" lang="en" hreflang="en">English</a></nav>
+</div>
+<div class="intro"><h1>Política de privacidad</h1><p>Aplicaciones CODI para Garmin Connect IQ · <time datetime="2026-12-20">20 de diciembre de 2026</time></p></div>
+</div></header>
+<main class="wrap">
+<aside><nav aria-label="Contenido"><b>En esta página</b>
+<a href="#aplicaciones">Aplicaciones</a>
+<a href="#owm">OpenWeatherMap</a>
+<a href="#control">Ajustes y borrado</a>
+<a href="#servicios">Servicios externos</a>
+<a href="#contacto">Contacto y derechos</a>
+</nav></aside>
+<article>
+<p>Las aplicaciones CODI muestran datos de tu dispositivo Garmin. El desarrollador no recibe tus métricas, coordenadas ni claves API a través de las aplicaciones.</p>
+<p>Si activas OpenWeatherMap en Macizo o MTB Iberia, la aplicación envía tu ubicación redondeada y tu clave API a ese servicio. Las demás funciones de CODI se pueden usar sin esa conexión.</p>
+<p>CODI es un proyecto personal de <strong>jmgallardo</strong>, desarrollador en Connect IQ. Las aplicaciones no crean cuentas propias, no venden información y no incorporan publicidad ni herramientas de seguimiento.</p>
+<section id="aplicaciones">
+<h2>Qué utiliza cada aplicación</h2>
+<nav class="shortcuts" aria-label="Ir a una aplicación"><a href="#macizo">Macizo</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#mtb">MTB Iberia</a></nav>
+<h3 id="macizo">Macizo CODI</h3>
+<p>La esfera usa la hora, la fecha, la batería, las alarmas, el número de avisos, la altitud, los datos solares y el tiempo. Según tu configuración, muestra actividad, pulso, frecuencia cardiaca en reposo, sueño, estrés, Body Battery y oxígeno en sangre. Puede mostrar una ciudad escrita por ti, la localidad de la observación de Garmin o una localidad consultada a OpenWeatherMap.</p>
+<h3 id="meridian">Meridian CODI</h3>
+<p>Muestra hora, fecha, batería, pasos, objetivo diario y datos meteorológicos de Garmin. Utiliza el amanecer y el atardecer para distinguir el día de la noche. La esfera no realiza consultas a servicios externos.</p>
+<h3 id="vector">Vector CODI</h3>
+<p>Muestra batería, actividad, pasos, distancia, pisos, calorías, pulso, sueño, recuperación, Body Battery y tiempo. Si faltan datos solares, puede calcular el próximo amanecer o atardecer con la ubicación de la observación meteorológica de Garmin. Realiza el cálculo en el reloj, sin activar el GPS ni enviar esa ubicación a terceros.</p>
+<h3 id="pulso">Pulso CODI</h3>
+<p>Muestra datos de actividad, batería, altitud, tiempo, pulso, estrés y Body Battery. Para dibujar la gráfica de frecuencia cardiaca consulta las lecturas de la última hora disponibles en el reloj. No crea una copia permanente del historial ni lo envía a terceros.</p>
+<h3 id="mtb">MTB Iberia CODI</h3>
+<p>Durante la actividad, el campo de datos usa velocidad, rumbo, distancia, tiempo, altitud, desnivel, calorías, frecuencia cardiaca y zonas de ciclismo para mostrar tu progreso y estimar la pendiente y el viento relativo. Utiliza la posición que proporciona Garmin para la hora local y la puesta de sol. Puede consultar el tiempo a OpenWeatherMap si has configurado una clave.</p>
+</section>
+<section id="owm">
+<h2>Cuándo se comparte la ubicación</h2>
+<p>Garmin es el proveedor meteorológico predeterminado. Las consultas opcionales a OpenWeatherMap (OWM) se realizan por HTTPS. OWM recibe la clave API que proporcionas para autenticar la solicitud y las coordenadas necesarias para responder. El redondeo reduce la precisión, pero la ubicación sigue pudiendo identificar una zona concreta.</p>
+<h3>Macizo</h3>
+<p>Si seleccionas OWM para el tiempo o eliges «Ciudad (OWM)», la esfera consulta la última posición disponible y redondea la latitud y la longitud a tres decimales. No enciende el GPS. Puede solicitar la localidad, las condiciones actuales y la previsión. El intervalo meteorológico inicial es de 30 minutos y puedes elegir 15, 30, 60 o 120 minutos. La opción de ciudad funciona también con el tiempo de Garmin.</p>
+<h3>MTB Iberia</h3>
+<p>Con una clave configurada, el campo puede solicitar el tiempo mientras el temporizador de la actividad está en marcha y hay una posición GPS utilizable. Redondea las coordenadas a dos decimales. Las consultas sucesivas pueden reflejar tu desplazamiento durante la ruta.</p>
+<p class="note">Ninguna aplicación CODI envía a OWM tu pulso, las demás métricas de salud, el contenido de los avisos o un archivo con tu ruta.</p>
+</section>
+<section id="control">
+<h2>Ajustes, conservación y borrado</h2>
+<p>Las preferencias y la clave API se conservan en los ajustes de Connect IQ o en el dispositivo, según dónde las introduzcas. CODI no mantiene un servidor con copias de esos datos.</p>
+<h3>Desactivar OWM en Macizo</h3>
+<p>Selecciona Garmin como proveedor y elige una opción distinta de «Ciudad (OWM)» sobre la hora. Al desactivar ambas funciones se borran la posición y los resultados guardados por la esfera. Para eliminar también la clave, usa «Clave OWM» → «Borrar clave» en el reloj.</p>
+<p>Macizo conserva la vista, los campos elegidos y la ciudad fija que hayas escrito. Mientras uses OWM, sustituye la posición anterior y los resultados recientes en lugar de crear un historial de rutas. Puedes cambiar la ciudad fija en los ajustes.</p>
+<h3>Desactivar OWM en MTB Iberia</h3>
+<p>Borra la clave en los ajustes del campo y guarda los cambios. La zona horaria de referencia se conserva como preferencia. El campo guarda temporalmente la posición redondeada y la hora de una consulta pendiente. La tarea en segundo plano borra esa solicitud al leerla y descarta las que llegan con más de 90 segundos de retraso.</p>
+<p>Puedes desinstalar una aplicación para detener su acceso al dispositivo. Desactivarla no elimina la información que Garmin u OWM ya hayan tratado en sus propios servicios.</p>
+</section>
+<section id="servicios">
+<h2>Servicios externos</h2>
+<p>Consulta la <a href="https://www.garmin.com/es-ES/privacy/connectiq/policy/">política de Garmin Connect IQ</a> para conocer el tratamiento de los datos de su plataforma y la <a href="https://openweather.co.uk/privacy-policy">política de OpenWeather</a> para las consultas de ubicación y tiempo.</p>
+<p>Esta página se aloja en GitHub Pages. No añade cookies, analítica ni recursos de terceros. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub registra la dirección IP de las visitas por seguridad</a>.</p>
+</section>
+<section id="contacto">
+<h2>Contacto y derechos</h2>
+<p>Para consultar, rectificar o solicitar la eliminación de información que hayas facilitado al desarrollador, escribe a <a href="mailto:jm.gallardop@gmail.com">jm.gallardop@gmail.com</a> o elige «Contactar con el desarrollador» en Connect IQ. Indica el nombre de la aplicación. Evita adjuntar claves API, ubicaciones o datos de salud.</p>
+<p>Si escribes al desarrollador, tu correo y el contenido del mensaje se utilizan para atender la consulta durante el tiempo necesario para resolverla. Para ejercer tus derechos sobre datos tratados por Garmin u OpenWeather, contacta directamente con el servicio correspondiente. También puedes presentar una reclamación ante tu autoridad de protección de datos.</p>
+</section>
+</article></main>
+<footer><div class="wrap"><span>CODI · Garmin Connect IQ</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+</body></html>
