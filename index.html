@@ -17,7 +17,7 @@
 <a class="catalog-link" href="catalogo.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Catálogo</a>
 <nav class="lang" aria-label="Idioma"><strong>Español</strong><a href="en.html" lang="en" hreflang="en">English</a></nav>
 </div>
-<div class="intro"><h1>Política de privacidad</h1><p>Aplicaciones CODI para Garmin Connect IQ · <time datetime="2026-12-20">20 de diciembre de 2026</time></p></div>
+<div class="intro"><h1>Política de privacidad</h1><p>Aplicaciones CODI para Garmin Connect IQ · <time datetime="2026-12-21">21 de diciembre de 2026</time></p></div>
 </div></header>
 <main class="wrap">
 <aside><nav aria-label="Contenido"><b>En esta página</b>
@@ -29,13 +29,15 @@
 </nav></aside>
 <article>
 <p>Las aplicaciones CODI muestran datos de tu dispositivo Garmin. El desarrollador no recibe tus métricas, coordenadas ni claves API a través de las aplicaciones.</p>
-<p>Si activas OpenWeatherMap en Wheel Codi o MTB Iberia, la aplicación envía tu ubicación redondeada y tu clave API a ese servicio. Las demás funciones de CODI se pueden usar sin esa conexión.</p>
+<p>Si activas OpenWeatherMap en Wheel Codi, Órbitas Codi o MTB Iberia, la aplicación envía tu ubicación redondeada y tu clave API a ese servicio. Las demás funciones de CODI se pueden usar sin esa conexión.</p>
 <p>CODI es un proyecto personal de <strong>jmgallardo</strong>, desarrollador en Connect IQ. Las aplicaciones no crean cuentas propias, no venden información y no incorporan publicidad ni herramientas de seguimiento.</p>
 <section id="aplicaciones">
 <h2>Qué utiliza cada aplicación</h2>
-<nav class="shortcuts" aria-label="Ir a una aplicación"><a href="#wheel">Wheel Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#mtb">MTB Iberia</a></nav>
+<nav class="shortcuts" aria-label="Ir a una aplicación"><a href="#wheel">Wheel Codi</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#mtb">MTB Iberia</a></nav>
 <h3 id="wheel">Wheel Codi</h3>
 <p>La esfera usa la hora, la fecha, la batería, las alarmas, el número de avisos, la altitud, los datos solares y el tiempo. Según tu configuración, muestra actividad, pulso, frecuencia cardiaca en reposo, sueño, estrés, Body Battery y oxígeno en sangre. Puede mostrar una ciudad escrita por ti, la localidad de la observación de Garmin o una localidad consultada a OpenWeatherMap.</p>
+<h3 id="orbitas">Órbitas Codi</h3>
+<p>La esfera consulta la hora, la fecha, la batería, las alarmas, el número de avisos y la conexión al teléfono. Según los campos elegidos, muestra actividad, pulso, frecuencia cardiaca en reposo, Body Battery, estrés, oxígeno en sangre, altitud, presión, amanecer, puesta de sol y tiempo. Las métricas de salud y actividad se muestran en el reloj y no se envían a OpenWeatherMap.</p>
 <h3 id="meridian">Meridian CODI</h3>
 <p>Muestra hora, fecha, batería, pasos, objetivo diario y datos meteorológicos de Garmin. Utiliza el amanecer y el atardecer para distinguir el día de la noche. La esfera no realiza consultas a servicios externos.</p>
 <h3 id="vector">Vector CODI</h3>
@@ -50,6 +52,8 @@
 <p>Garmin es el proveedor meteorológico predeterminado. Las consultas opcionales a OpenWeatherMap (OWM) se realizan por HTTPS. OWM recibe la clave API que proporcionas para autenticar la solicitud y las coordenadas necesarias para responder. El redondeo reduce la precisión, pero la ubicación sigue pudiendo identificar una zona concreta.</p>
 <h3>Wheel Codi</h3>
 <p>Si seleccionas OWM para el tiempo o eliges «Ciudad (OWM)», la esfera consulta la última posición disponible y redondea la latitud y la longitud a tres decimales. No enciende el GPS. Puede solicitar la localidad, las condiciones actuales y la previsión. El intervalo meteorológico inicial es de 30 minutos y puedes elegir 15, 30, 60 o 120 minutos. La opción de ciudad funciona también con el tiempo de Garmin.</p>
+<h3>Órbitas Codi</h3>
+<p>Solo si eliges OpenWeatherMap e introduces tu clave, la esfera envía a ese servicio la clave y la última ubicación disponible, redondeada a tres decimales. No activa el GPS. Consulta las condiciones actuales y la previsión en segundo plano cada 30 minutos por defecto. Puedes elegir 15, 30, 60 o 90 minutos. Si la consulta falla, utiliza los datos disponibles de Garmin.</p>
 <h3>MTB Iberia</h3>
 <p>Con una clave configurada, el campo puede solicitar el tiempo mientras el temporizador de la actividad está en marcha y hay una posición GPS utilizable. Redondea las coordenadas a dos decimales. Las consultas sucesivas pueden reflejar tu desplazamiento durante la ruta.</p>
 <p class="note">Ninguna aplicación CODI envía a OWM tu pulso, las demás métricas de salud, el contenido de los avisos o un archivo con tu ruta.</p>
@@ -60,6 +64,8 @@
 <h3>Desactivar OWM en Wheel Codi</h3>
 <p>Selecciona Garmin como proveedor y elige una opción distinta de «Ciudad (OWM)» sobre la hora. Al desactivar ambas funciones se borran la posición y los resultados guardados por la esfera. Para eliminar también la clave, usa «Clave OWM» → «Borrar clave» en el reloj.</p>
 <p>Wheel Codi conserva la vista, los campos elegidos y la ciudad fija que hayas escrito. Mientras uses OWM, sustituye la posición anterior y los resultados recientes en lugar de crear un historial de rutas. Puedes cambiar la ciudad fija en los ajustes.</p>
+<h3>Desactivar OWM en Órbitas Codi</h3>
+<p>La esfera guarda los campos elegidos, el desfase horario y los ajustes del tiempo. Sustituye la posición redondeada y el informe meteorológico en lugar de crear un historial. Para detener las consultas y borrar la posición, el informe y los datos de reintento, selecciona Garmin como proveedor. Para eliminar también la clave, vacía el campo «Clave API de OpenWeatherMap» en Connect IQ, guarda y sincroniza el reloj.</p>
 <h3>Desactivar OWM en MTB Iberia</h3>
 <p>Borra la clave en los ajustes del campo y guarda los cambios. La zona horaria de referencia se conserva como preferencia. El campo guarda temporalmente la posición redondeada y la hora de una consulta pendiente. La tarea en segundo plano borra esa solicitud al leerla y descarta las que llegan con más de 90 segundos de retraso.</p>
 <p>Puedes desinstalar una aplicación para detener su acceso al dispositivo. Desactivarla no elimina la información que Garmin u OWM ya hayan tratado en sus propios servicios.</p>
