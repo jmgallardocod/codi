@@ -29,13 +29,17 @@
 </nav></aside>
 <article>
 <p>CODI apps display data from your Garmin device. The developer does not receive your metrics, coordinates or API keys through the apps.</p>
-<p>If you enable OpenWeatherMap in Wheel Codi, Dive minimal CODI, Órbitas Codi, Carrera Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
+<p>If you enable OpenWeatherMap in Wheel Codi, Ritmo Codi, Dive minimal CODI, Órbitas Codi, Carrera Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
 <p>CODI is a personal project by <strong>jmgallardo</strong>, a Connect IQ developer. The apps do not create their own accounts, sell information or include ads or tracking tools.</p>
 <section id="aplicaciones">
 <h2>What each app uses</h2>
-<nav class="shortcuts" aria-label="Go to an app"><a href="#wheel">Wheel Codi</a><a href="#dive">Dive minimal CODI</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#carrera">Carrera Codi</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
+<nav class="shortcuts" aria-label="Go to an app"><a href="#wheel">Wheel Codi</a><a href="#ritmo">Ritmo Codi</a><a href="#dive">Dive minimal CODI</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#carrera">Carrera Codi</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
 <h3 id="wheel">Wheel Codi</h3>
 <p>The watch face uses the time, date, battery level, alarm status, notification count, altitude, sunrise, sunset and weather. Depending on your settings, it displays activity, heart rate, resting heart rate, sleep, stress, Body Battery and blood oxygen. It can show a city you enter, the name of the Garmin weather observation location or a place name from OpenWeatherMap.</p>
+<h3 id="ritmo">Ritmo Codi</h3>
+<p>Ritmo displays the time, date and your chosen metrics. It reads battery and connection status, alarms, notification count, activity, profile information, sunrise, sunset and environmental data from the watch. It does not read notification contents. The watch creates the health summary locally. It may include current and resting heart rate, stress, respiration, Body Battery, SpO₂, sleep, recovery time and VO₂ max. Neither the developer nor OpenWeatherMap receives these readings.</p>
+<p>Ritmo saves your preferences and goals. Garmin provides weather by default. Only if you select OpenWeatherMap and enter your key does Ritmo send the key and the last available location rounded to three decimal places to OpenWeatherMap over HTTPS. It does not activate GPS. The watch requests current weather and a forecast every 15, 30, 60 or 90 minutes depending on your settings and connection. New results replace previous ones.</p>
+<p>Select Garmin to stop requests and clear the stored position, forecast and retry data. To delete the key as well, clear its field in Connect IQ, save and sync.</p>
 <h3 id="dive">Dive minimal CODI</h3>
 <p>Dive minimal CODI displays time, date, battery, activity, profile information and health readings available on your watch. These can include current and resting heart rate, respiration, Body Battery, stress, SpO₂, sleep score, recovery time and VO₂ max. It can also show environmental data, alarms, connection status and the number of notifications, without reading their content. The watch creates the health report locally. The developer does not receive these readings.</p>
 <p>The watch stores preferences and, if you choose to keep your last screen, the screen number. This setting does not save the contents of the report. Only the time is shown in low power mode. Health may reappear when you wake the watch.</p>
