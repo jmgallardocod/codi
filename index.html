@@ -29,11 +29,11 @@
 </nav></aside>
 <article>
 <p>Las aplicaciones CODI muestran datos de tu dispositivo Garmin. El desarrollador no recibe tus métricas, coordenadas ni claves API a través de las aplicaciones.</p>
-<p>Si activas OpenWeatherMap en Wheel Codi, Órbitas Codi o MTB Iberia, la aplicación envía tu ubicación redondeada y tu clave API a ese servicio. Las demás funciones de CODI se pueden usar sin esa conexión.</p>
+<p>Si activas OpenWeatherMap en Wheel Codi, Órbitas Codi, Carrera Codi o MTB Iberia, la aplicación envía tu ubicación redondeada y tu clave API a ese servicio. Las demás funciones de CODI se pueden usar sin esa conexión.</p>
 <p>CODI es un proyecto personal de <strong>jmgallardo</strong>, desarrollador en Connect IQ. Las aplicaciones no crean cuentas propias, no venden información y no incorporan publicidad ni herramientas de seguimiento.</p>
 <section id="aplicaciones">
 <h2>Qué utiliza cada aplicación</h2>
-<nav class="shortcuts" aria-label="Ir a una aplicación"><a href="#wheel">Wheel Codi</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
+<nav class="shortcuts" aria-label="Ir a una aplicación"><a href="#wheel">Wheel Codi</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#carrera">Carrera Codi</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
 <h3 id="wheel">Wheel Codi</h3>
 <p>La esfera usa la hora, la fecha, la batería, las alarmas, el número de avisos, la altitud, los datos solares y el tiempo. Según tu configuración, muestra actividad, pulso, frecuencia cardiaca en reposo, sueño, estrés, Body Battery y oxígeno en sangre. Puede mostrar una ciudad escrita por ti, la localidad de la observación de Garmin o una localidad consultada a OpenWeatherMap.</p>
 <h3 id="orbitas">Órbitas Codi</h3>
@@ -44,6 +44,9 @@
 <p>Muestra batería, actividad, pasos, distancia, pisos, calorías, pulso, sueño, recuperación, Body Battery y tiempo. Si faltan datos solares, puede calcular el próximo amanecer o atardecer con la ubicación de la observación meteorológica de Garmin. Realiza el cálculo en el reloj, sin activar el GPS ni enviar esa ubicación a terceros.</p>
 <h3 id="pulso">Pulso CODI</h3>
 <p>Muestra datos de actividad, batería, altitud, tiempo, pulso, estrés y Body Battery. Para dibujar la gráfica de frecuencia cardiaca consulta las lecturas de la última hora disponibles en el reloj. No crea una copia permanente del historial ni lo envía a terceros.</p>
+<h3 id="carrera">Carrera Codi</h3>
+<p>Carrera Codi usa la velocidad, el tiempo de actividad, el pulso y las zonas de FC de carrera en el reloj. Guarda en el archivo FIT la evolución del patrón global y del tramo, la clasificación final, los porcentajes y el tiempo por tipo de esfuerzo. Garmin gestiona la sincronización. Puedes controlar la visibilidad de la actividad y borrarla desde Garmin Connect. El desarrollador no recibe estos datos.</p>
+<p>Por defecto se consultan las condiciones de Garmin Weather. Si configuras tu clave personal de OpenWeatherMap, el campo utiliza la ubicación facilitada por la actividad para solicitar el tiempo. La clave y las coordenadas no se incluyen en los campos FIT de Carrera Codi.</p>
 <h3 id="fuerza">Fuerza Codi</h3>
 <p>Fuerza Codi consulta en el reloj tu frecuencia cardiaca, las zonas de FC del perfil deportivo, el tiempo de actividad y las calorías totales de la sesión. Usa el pulso para estimar el patrón global y el de cada tramo.</p>
 <p>El campo añade al archivo FIT de la actividad la evolución de ambos patrones, la clasificación final y el tiempo y porcentaje por categoría. Al sincronizar la actividad, Garmin procesa esos datos en Garmin Connect según tus ajustes de privacidad. Puedes gestionar o borrar la actividad desde Garmin Connect. El campo no solicita ubicación ni envía datos al desarrollador, a Ko-fi ni a otros servicios externos.</p>
@@ -57,6 +60,9 @@
 <p>Si seleccionas OWM para el tiempo o eliges «Ciudad (OWM)», la esfera consulta la última posición disponible y redondea la latitud y la longitud a tres decimales. No enciende el GPS. Puede solicitar la localidad, las condiciones actuales y la previsión. El intervalo meteorológico inicial es de 30 minutos y puedes elegir 15, 30, 60 o 120 minutos. La opción de ciudad funciona también con el tiempo de Garmin.</p>
 <h3>Órbitas Codi</h3>
 <p>Solo si eliges OpenWeatherMap e introduces tu clave, la esfera envía a ese servicio la clave y la última ubicación disponible, redondeada a tres decimales. No activa el GPS. Consulta las condiciones actuales y la previsión en segundo plano cada 30 minutos por defecto. Puedes elegir 15, 30, 60 o 90 minutos. Si la consulta falla, utiliza los datos disponibles de Garmin.</p>
+<h3>Carrera Codi</h3>
+<p>Al introducir tu clave de OpenWeatherMap en Connect IQ, autorizas consultas de temperatura, estado del cielo y humedad durante la carrera. Con el cronómetro activo y una ubicación válida, el campo solicita el tiempo aproximadamente cada diez minutos. Envía a OpenWeatherMap la clave y la latitud y longitud redondeadas a dos decimales. Al leer la petición pendiente, la tarea de fondo la borra y descarta las que tienen 90 segundos o más. La clave se conserva en los ajustes de la aplicación.</p>
+<p>Para desactivar las consultas, deja la clave vacía en Connect IQ, guarda y sincroniza. El campo vuelve a Garmin Weather, que también utiliza cuando falla OpenWeatherMap o caduca su observación.</p>
 <h3>MTB Iberia</h3>
 <p>Con una clave configurada, el campo puede solicitar el tiempo mientras el temporizador de la actividad está en marcha y hay una posición GPS utilizable. Redondea las coordenadas a dos decimales. Las consultas sucesivas pueden reflejar tu desplazamiento durante la ruta.</p>
 <p class="note">Ninguna aplicación CODI envía a OWM tu pulso, las demás métricas de salud, el contenido de los avisos o un archivo con tu ruta.</p>

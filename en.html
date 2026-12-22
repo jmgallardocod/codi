@@ -29,11 +29,11 @@
 </nav></aside>
 <article>
 <p>CODI apps display data from your Garmin device. The developer does not receive your metrics, coordinates or API keys through the apps.</p>
-<p>If you enable OpenWeatherMap in Wheel Codi, Órbitas Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
+<p>If you enable OpenWeatherMap in Wheel Codi, Órbitas Codi, Carrera Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
 <p>CODI is a personal project by <strong>jmgallardo</strong>, a Connect IQ developer. The apps do not create their own accounts, sell information or include ads or tracking tools.</p>
 <section id="aplicaciones">
 <h2>What each app uses</h2>
-<nav class="shortcuts" aria-label="Go to an app"><a href="#wheel">Wheel Codi</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
+<nav class="shortcuts" aria-label="Go to an app"><a href="#wheel">Wheel Codi</a><a href="#orbitas">Órbitas Codi</a><a href="#meridian">Meridian</a><a href="#vector">Vector</a><a href="#pulso">Pulso</a><a href="#carrera">Carrera Codi</a><a href="#fuerza">Fuerza Codi</a><a href="#mtb">MTB Iberia</a></nav>
 <h3 id="wheel">Wheel Codi</h3>
 <p>The watch face uses the time, date, battery level, alarm status, notification count, altitude, sunrise, sunset and weather. Depending on your settings, it displays activity, heart rate, resting heart rate, sleep, stress, Body Battery and blood oxygen. It can show a city you enter, the name of the Garmin weather observation location or a place name from OpenWeatherMap.</p>
 <h3 id="orbitas">Órbitas Codi</h3>
@@ -44,6 +44,9 @@
 <p>Vector displays battery level, activity, steps, distance, floors climbed, calories, heart rate, sleep, recovery, Body Battery and weather. If solar data is missing, it can calculate the next sunrise or sunset from the Garmin weather observation location. The calculation runs on the watch without activating GPS or sending that location to third parties.</p>
 <h3 id="pulso">Pulso CODI</h3>
 <p>Pulso displays activity, battery level, altitude, weather, heart rate, stress and Body Battery. It reads the last hour of heart rate data available on the watch to draw a graph. It does not keep a permanent copy of that history or send it to third parties.</p>
+<h3 id="carrera">Carrera Codi</h3>
+<p>Carrera Codi uses speed, timer time, heart rate and running heart rate zones on the watch. It writes the overall and segment patterns, final classification, percentages and time by effort category to the activity FIT file. Garmin handles syncing. You can manage visibility and delete the activity in Garmin Connect. The developer receives none of these data.</p>
+<p>The field uses Garmin Weather by default. If you enter a personal OpenWeatherMap key, the field uses the location supplied by the activity to request weather. The key and coordinates are not part of the FIT fields added by Carrera Codi.</p>
 <h3 id="fuerza">Fuerza Codi</h3>
 <p>Fuerza Codi reads heart rate, sport profile heart rate zones, activity time and total workout calories on your watch. It uses heart rate to estimate the overall and segment patterns.</p>
 <p>The field writes both pattern timelines, the final classification, time and percentage per category to the activity FIT file. When you sync the activity, Garmin processes these data in Garmin Connect according to your privacy settings. You can manage or delete the activity in Garmin Connect. The field does not request location or send data to the developer, Ko-fi or other external services.</p>
@@ -57,6 +60,9 @@
 <p>If you select OWM for weather or choose “Ciudad (OWM)”, the watch face reads the last available position and rounds latitude and longitude to three decimal places. It does not activate GPS. It can request a place name, current conditions and a forecast. Weather updates default to 30 minutes. You can choose 15, 30, 60 or 120 minutes. The city option also works with Garmin weather.</p>
 <h3>Órbitas Codi</h3>
 <p>Only when you select OpenWeatherMap and enter your key does the watch face send the key and the last available location, rounded to three decimal places, to that service. It does not activate GPS. It requests current conditions and forecasts in the background every 30 minutes by default. You can choose 15, 30, 60 or 90 minutes. If a request fails, it uses available Garmin data.</p>
+<h3>Carrera Codi</h3>
+<p>Entering your personal OpenWeatherMap key in Connect IQ enables requests for temperature, conditions and humidity. With the timer running and a valid location, the field requests weather about every ten minutes. It sends your key and coordinates rounded to two decimal places to OpenWeatherMap. The background task deletes each pending request when read and discards requests aged 90 seconds or more. The key stays in the app settings.</p>
+<p>To turn off requests, clear the key in Connect IQ, save and sync. The field returns to Garmin Weather. It also uses Garmin when OpenWeatherMap fails or its observations expire.</p>
 <h3>MTB Iberia</h3>
 <p>With a key configured, the data field can request weather while the activity timer is running and a usable GPS position is available. It rounds coordinates to two decimal places. Successive requests may reveal your movement during a ride.</p>
 <p class="note">No CODI app sends your heart rate, other health metrics, notification content or a file containing your route to OWM.</p>

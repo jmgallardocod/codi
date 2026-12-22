@@ -2,7 +2,7 @@
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catálogo CODI · Esferas y campos de datos para Garmin</title>
-<meta name="description" content="Explora las esferas Wheel Codi, Órbitas Codi, Vector y Meridian y los campos de datos MTB Iberia y Fuerza Codi con capturas y guías de uso.">
+<meta name="description" content="Explora las esferas Wheel Codi, Órbitas Codi, Vector y Meridian y los campos de datos MTB Iberia, Carrera Codi y Fuerza Codi con capturas y guías de uso.">
 <meta name="theme-color" content="#11181b"><meta name="referrer" content="no-referrer">
 <link rel="alternate" hreflang="en" href="catalogue.html">
 <link rel="stylesheet" href="catalog.css"><script defer src="catalog.js"></script>
@@ -26,15 +26,16 @@
  <div class="pager">
   <button type="button" class="prev" aria-label="Aplicación anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
   <button type="button" class="next" aria-label="Aplicación siguiente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
-  <div class="counter"><span>01</span><div class="track"><i style="width:14.285714285714286%"></i></div>07</div>
+  <div class="counter"><span>01</span><div class="track"><i style="width:12.5%"></i></div>08</div>
  </div>
 </div></section>
 <section class="wrap browse" id="collection">
- <div class="browseHead"><h2>Colección <sup>07</sup></h2>
+ <div class="browseHead"><h2>Colección <sup>08</sup></h2>
   <div class="filters" role="group" aria-label="Filtrar catálogo">
    <button data-filter="all" aria-pressed="true">Todo</button>
    <button data-filter="watch" aria-pressed="false">Esferas</button>
    <button data-filter="bike" aria-pressed="false">Ciclismo</button>
+   <button data-filter="run" aria-pressed="false">Carrera</button>
    <button data-filter="gym" aria-pressed="false">Fuerza</button>
   </div>
  </div>
@@ -134,13 +135,37 @@
    <template><img src="meridian.png" alt="Meridian · Pantalla activa" loading="lazy" width="454" height="454"><img src="meridian-aod.png" alt="Meridian · Siempre activa" loading="lazy" width="454" height="454"></template>
   </dialog>
  </article>
-<article data-group="gym" data-key="fuerza" style="--shade:#3b4146">
+<article data-group="run" data-key="carrera" style="--shade:#3b4146">
+  <a class="entry" href="#carrera" aria-label="Ver ficha de Carrera Codi">
+   <div class="picture"><span class="device round"><i class="strap"></i><i class="keys"></i><span class="body"><span class="glass"><img src="carrera.png" alt="Carrera Codi · En carrera" loading="lazy" width="454" height="454"></span></span></span><span class="expand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+   <div class="entryInfo"><div class="meta">Campo de datos · Carrera</div><h3>Carrera Codi</h3>
+   <p>El ritmo en el centro y tres minutos de pulso de un vistazo. Compara el esfuerzo del tramo con el de toda la carrera y consulta el tiempo al aire libre.</p><div class="availability"><span class="state ">Próximamente</span><small>v1.0</small></div></div>
+  </a>
+  <dialog id="carrera" aria-labelledby="name-4">
+   <div class="detail">
+    <button class="close" type="button" aria-label="Cerrar ficha" autofocus>×</button>
+    <div class="showroom">
+     <button class="magnify" aria-label="Ampliar captura" type="button"><span class="lens"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M10 6.5v7M6.5 10h7"/></svg></span><span class="raw "><img src="carrera.png" alt="Carrera Codi · En carrera" loading="lazy" width="454" height="454"></span></button>
+     <div class="views"><button type="button" class="view" aria-pressed="true" data-idx="0">En carrera</button><button type="button" class="view" aria-pressed="false" data-idx="1">Resumen</button></div>
+    </div>
+    <div class="details"><div class="meta">Campo de datos · Carrera &nbsp; / &nbsp; v1.0</div>
+     <h2 id="name-4">Carrera Codi</h2><span class="state ">Próximamente</span>
+
+     <h3>Mientras corres</h3><p>En Carrera, añade una pantalla de un único campo y selecciona Carrera Codi. El ritmo en min/km se suaviza con los últimos cinco segundos de velocidad. Consulta la hora, el cronómetro sin pausas, tu pulso, zona y porcentaje de FC máxima. La gráfica recoge tres minutos de pulso.</p><h3>Global y tramo</h3><p>Global analiza la carrera tras cinco minutos de pulso válido. Tramo revisa los últimos tres minutos cada 30 segundos. Las etiquetas estiman el esfuerzo con tus zonas de FC y los cambios de velocidad. Umbral no es una medición del umbral de lactato.</p><h3>Temperatura, cielo y humedad</h3><p>Garmin Weather es el proveedor inicial. Si añades tu clave de OpenWeatherMap en Connect IQ, el campo intentará actualizar el tiempo cada diez minutos durante la carrera. Si la consulta falla o el dato caduca, vuelve a Garmin. Los guiones indican que falta el dato. La temperatura se expresa en °C y procede del servicio meteorológico.</p><h3>Al pausar y guardar</h3><p>La pausa muestra tiempos y porcentajes cuando el campo queda visible. Al sincronizar la carrera, Garmin Connect recibe dos series y el resumen. 0 = sin clasificar, 1 = recuperación, 2 = suave, 3 = rodaje, 4 = tempo, 5 = umbral y 6 = series.</p>
+     <h3>Compatibilidad</h3><p>fēnix 8 AMOLED de 47 y 51 mm y tactix 8 AMOLED de 47 mm. Interfaz en español e inglés.</p>
+     <a class="privacy" href="index.html#carrera">Uso de datos y privacidad <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </div>
+   </div>
+   <template><img src="carrera.png" alt="Carrera Codi · En carrera" loading="lazy" width="454" height="454"><img src="carrera-resumen.png" alt="Carrera Codi · Resumen" loading="lazy" width="454" height="454"></template>
+  </dialog>
+ </article>
+<article data-group="gym" data-key="fuerza" style="--shade:#444644">
   <a class="entry" href="#fuerza" aria-label="Ver ficha de Fuerza Codi">
    <div class="picture"><span class="device round"><i class="strap"></i><i class="keys"></i><span class="body"><span class="glass"><img src="fuerza.png" alt="Fuerza Codi · Entrenamiento" loading="lazy" width="454" height="454"></span></span></span><span class="expand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
    <div class="entryInfo"><div class="meta">Campo de datos · Fuerza e HIIT</div><h3>Fuerza Codi</h3>
    <p>Sigue el pulso entre series y compara los últimos tres minutos con el entrenamiento completo. Al terminar, consulta cuánto tiempo pasaste en cada patrón.</p><div class="availability"><span class="state ">Próximamente</span><small>v1.0</small></div></div>
   </a>
-  <dialog id="fuerza" aria-labelledby="name-4">
+  <dialog id="fuerza" aria-labelledby="name-5">
    <div class="detail">
     <button class="close" type="button" aria-label="Cerrar ficha" autofocus>×</button>
     <div class="showroom">
@@ -148,7 +173,7 @@
      <div class="views"><button type="button" class="view" aria-pressed="true" data-idx="0">Entrenamiento</button><button type="button" class="view" aria-pressed="false" data-idx="1">Resumen</button></div>
     </div>
     <div class="details"><div class="meta">Campo de datos · Fuerza e HIIT &nbsp; / &nbsp; v1.0</div>
-     <h2 id="name-4">Fuerza Codi</h2><span class="state ">Próximamente</span>
+     <h2 id="name-5">Fuerza Codi</h2><span class="state ">Próximamente</span>
 
      <h3>En la muñeca</h3><p>En Fuerza o HIIT, añade una pantalla de un único campo y elige Fuerza Codi en Connect IQ. Verás hora, cronómetro, pulso, zona de FC, porcentaje de tu frecuencia máxima y las calorías totales de la sesión que indica Garmin. La gráfica recoge los últimos dos minutos de pulso.</p><h3>Global y tramo</h3><p>Global analiza la sesión a partir de cinco minutos con pulso válido. Tramo revisa los últimos tres minutos cada 30 segundos. Las etiquetas describen patrones de pulso orientativos. El campo no cuenta repeticiones ni mide la fatiga muscular.</p><h3>Al terminar</h3><p>Al pausar el cronómetro verás el reparto de tiempos y porcentajes si el reloj mantiene el campo visible. El campo guarda dos series en el archivo FIT para Garmin Connect. Cada número identifica un patrón de pulso. 0 = sin clasificar, 1 = cardio, 2 = fuerza, 3 = HIIT, 4 = WOD intenso y 5 = mixto.</p>
      <h3>Compatibilidad</h3><p>fēnix 8 AMOLED de 47 y 51 mm y tactix 8 AMOLED de 47 mm. Interfaz en español e inglés.</p>
@@ -158,13 +183,13 @@
    <template><img src="fuerza.png" alt="Fuerza Codi · Entrenamiento" loading="lazy" width="454" height="454"><img src="fuerza-resumen.png" alt="Fuerza Codi · Resumen" loading="lazy" width="454" height="454"></template>
   </dialog>
  </article>
-<article data-group="bike" data-key="mtb-reloj" style="--shade:#444644">
+<article data-group="bike" data-key="mtb-reloj" style="--shade:#31423f">
   <a class="entry" href="#mtb-reloj" aria-label="Ver ficha de MTB Iberia · Reloj">
    <div class="picture"><span class="device round"><i class="strap"></i><i class="keys"></i><span class="body"><span class="glass"><img src="mtb-reloj.png" alt="MTB Iberia · Actividad en reloj redondo" loading="lazy" width="454" height="454"></span></span></span><span class="expand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
    <div class="entryInfo"><div class="meta">Ciclismo · Reloj redondo</div><h3>MTB Iberia</h3>
    <p>Distancia, ascenso, pendiente y esfuerzo en la muñeca. Una flecha muestra cómo sopla el viento respecto a tu marcha.</p><div class="availability"><span class="state ready">Disponible</span><small>v1.0</small></div></div>
   </a>
-  <dialog id="mtb-reloj" aria-labelledby="name-5">
+  <dialog id="mtb-reloj" aria-labelledby="name-6">
    <div class="detail">
     <button class="close" type="button" aria-label="Cerrar ficha" autofocus>×</button>
     <div class="showroom">
@@ -172,7 +197,7 @@
      <div class="views"><span>Actividad en reloj redondo</span></div>
     </div>
     <div class="details"><div class="meta">Ciclismo · Reloj redondo &nbsp; / &nbsp; v1.0</div>
-     <h2 id="name-5">MTB Iberia</h2><span class="state ready">Disponible</span>
+     <h2 id="name-6">MTB Iberia</h2><span class="state ready">Disponible</span>
      <a class="cta install" href="https://apps.garmin.com/apps/fcfd0baf-0174-435b-9ae8-fe06b1087227" rel="noopener" target="_blank">Ver en Connect IQ<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
      <h3>El pulso en el centro</h3><p>El color del pulso cambia según tus zonas de ciclismo. A su lado aparecen la media, la zona y el porcentaje de la frecuencia máxima. El bloque superior reúne distancia, tiempo en ruta, ascenso acumulado y pendiente estimada.</p><h3>Luz y viento</h3><p>Consulta la hora de puesta de sol, la temperatura y la antigüedad de la observación. Los km/h con signo positivo indican viento a favor y los negativos, viento en contra. Es una estimación a partir del tiempo y el rumbo.</p><h3>Cómo configurarlo</h3><p>Añade una pantalla de un único campo al perfil de ciclismo y selecciona MTB Iberia Codi en Connect IQ. Elige España peninsular, Portugal continental o Canarias como referencia. Si el GPS detecta otra hora local verás un triángulo ámbar. Usa Garmin para el tiempo o añade tu clave de OpenWeatherMap.</p>
      <h3>Compatibilidad</h3><p>Relojes redondos compatibles, entre ellos fēnix 8 AMOLED, Forerunner 965 y Venu 3. Requiere un perfil de ciclismo.</p>
@@ -182,13 +207,13 @@
    <template><img src="mtb-reloj.png" alt="MTB Iberia · Actividad en reloj redondo" loading="lazy" width="454" height="454"></template>
   </dialog>
  </article>
-<article data-group="bike" data-key="mtb-edge" style="--shade:#31423f">
+<article data-group="bike" data-key="mtb-edge" style="--shade:#414342">
   <a class="entry" href="#mtb-edge" aria-label="Ver ficha de MTB Iberia · Edge">
    <div class="picture"><span class="device edge"><i class="strap"></i><i class="keys"></i><span class="body"><span class="glass"><img src="mtb-edge.png" alt="MTB Iberia · Vista en Edge 530" loading="lazy" width="246" height="322"></span></span></span><span class="expand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
    <div class="entryInfo"><div class="meta">Ciclismo · Edge y rectangulares</div><h3>MTB Iberia</h3>
    <p>Una pantalla de ruta para el manillar. Compara velocidad actual y media, sigue el desnivel y consulta la hora local al cruzar la frontera.</p><div class="availability"><span class="state ready">Disponible</span><small>v1.01</small></div></div>
   </a>
-  <dialog id="mtb-edge" aria-labelledby="name-6">
+  <dialog id="mtb-edge" aria-labelledby="name-7">
    <div class="detail">
     <button class="close" type="button" aria-label="Cerrar ficha" autofocus>×</button>
     <div class="showroom">
@@ -196,7 +221,7 @@
      <div class="views"><span>Vista en Edge 530</span></div>
     </div>
     <div class="details"><div class="meta">Ciclismo · Edge y rectangulares &nbsp; / &nbsp; v1.01</div>
-     <h2 id="name-6">MTB Iberia</h2><span class="state ready">Disponible</span>
+     <h2 id="name-7">MTB Iberia</h2><span class="state ready">Disponible</span>
      <a class="cta install" href="https://apps.garmin.com/apps/c7b49420-2daa-4780-9f4f-8cb88067c7a5" rel="noopener" target="_blank">Ver en Connect IQ<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
      <h3>Dos columnas para la ruta</h3><p>Compara velocidad instantánea y media en la parte superior. A la izquierda tienes la distancia, el tiempo y la altitud. A la derecha, el ascenso, el descenso y la pendiente estimada. La banda del pulso señala la zona de esfuerzo.</p><h3>Al cruzar la frontera</h3><p>La hora se adapta a la posición GPS. Un triángulo ámbar avisa si difiere de tu zona de referencia. Si no se puede determinar la zona por GPS, se utiliza la hora del dispositivo. También puedes consultar cuánto falta para el ocaso mirando la hora de puesta de sol.</p><h3>Viento y configuración</h3><p>Añade MTB Iberia Codi como único campo de una pantalla de ciclismo. La flecha muestra el viento relativo al rumbo. Un valor positivo indica viento a favor. La letra G señala Garmin y la O, OpenWeatherMap con tu propia clave. La cifra en minutos indica la antigüedad del dato.</p>
      <h3>Compatibilidad</h3><p>Garmin Edge compatibles, incluidos 530, 540, 840, 1040 y 1050. También Venu Sq 2, Venu Sq 2 Music y Venu X1.</p>
