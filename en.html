@@ -29,7 +29,7 @@
 </nav></aside>
 <article>
 <p>CODI apps display data from your Garmin device. The developer does not receive your metrics, coordinates or API keys through the apps.</p>
-<p>If you enable OpenWeatherMap in Wheel Codi, Ritmo Codi, Dive minimal CODI, Órbitas Codi, Carrera Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
+<p>If you enable OpenWeatherMap in Wheel Codi, Ritmo Codi, Dive minimal CODI, Órbitas Codi, Vector Codi 2.0, Carrera Codi or MTB Iberia, the app sends your rounded location and API key to that service. Other CODI features work without that connection.</p>
 <p>CODI is a personal project by <strong>jmgallardo</strong>, a Connect IQ developer. The apps do not create their own accounts, sell information or include ads or tracking tools.</p>
 <section id="aplicaciones">
 <h2>What each app uses</h2>
@@ -49,7 +49,7 @@
 <h3 id="meridian">Meridian CODI</h3>
 <p>This watch face displays the time, date, battery level, steps, daily goal and Garmin weather. It uses sunrise and sunset to distinguish day from night. The watch face does not query external services.</p>
 <h3 id="vector">Vector CODI</h3>
-<p>Vector displays battery level, activity, steps, distance, floors climbed, calories, heart rate, sleep, recovery, Body Battery and weather. If solar data is missing, it can calculate the next sunrise or sunset from the Garmin weather observation location. The calculation runs on the watch without activating GPS or sending that location to third parties.</p>
+<p>Starting with version 2.0, you can configure three arcs and five fields. Depending on your choices, Vector reads activity, goals, sleep, recovery, heart rate, resting heart rate from your profile, Body Battery, stress, blood oxygen, battery, connectivity, notification and alarm counts, altitude, pressure and weather. The fallback solar calculation uses the Garmin weather observation location on the watch. Health data is never sent to OpenWeatherMap. Garmin provides weather by default. See below for what is shared if you opt in to OpenWeatherMap.</p>
 <h3 id="pulso">Pulso CODI</h3>
 <p>Pulso displays activity, battery level, altitude, weather, heart rate, stress and Body Battery. It reads the last hour of heart rate data available on the watch to draw a graph. It does not keep a permanent copy of that history or send it to third parties.</p>
 <h3 id="carrera">Carrera Codi</h3>
@@ -66,7 +66,7 @@
 <p>Garmin is the default weather provider. Optional requests to OpenWeatherMap (OWM) use HTTPS. OWM receives your API key to authenticate the request and coordinates to provide the requested information. Rounding reduces precision, but the location can still identify a specific area.</p>
 <h3>Wheel Codi</h3>
 <p>If you select OWM for weather or choose “Ciudad (OWM)”, the watch face reads the last available position and rounds latitude and longitude to three decimal places. It does not activate GPS. It can request a place name, current conditions and a forecast. Weather updates default to 30 minutes. You can choose 15, 30, 60 or 120 minutes. The city option also works with Garmin weather.</p>
-<h3>Órbitas Codi</h3>
+<h3>Órbitas Codi and Vector Codi 2.0</h3>
 <p>Only when you select OpenWeatherMap and enter your key does the watch face send the key and the last available location, rounded to three decimal places, to that service. It does not activate GPS. It requests current conditions and forecasts in the background every 30 minutes by default. You can choose 15, 30, 60 or 90 minutes. If a request fails, it uses available Garmin data.</p>
 <h3>Carrera Codi</h3>
 <p>Entering your personal OpenWeatherMap key in Connect IQ enables requests for temperature, conditions and humidity. With the timer running and a valid location, the field requests weather about every ten minutes. It sends your key and coordinates rounded to two decimal places to OpenWeatherMap. The background task deletes each pending request when read and discards requests aged 90 seconds or more. The key stays in the app settings.</p>
@@ -81,7 +81,7 @@
 <h3>Turn off OWM in Wheel Codi</h3>
 <p>Select Garmin as the weather provider and change the option above the clock to something other than “Ciudad (OWM)”. Turning off both features removes the position and results stored by the watch face. To remove the key as well, choose “Clave OWM” → “Borrar clave” on the watch.</p>
 <p>Wheel Codi retains your selected view, data fields and any city you enter manually. While OWM is enabled, it replaces the previous position and recent results without building a route history. You can change the fixed city in settings.</p>
-<h3>Turn off OWM in Órbitas Codi</h3>
+<h3>Turn off OWM in Órbitas Codi and Vector Codi 2.0</h3>
 <p>The watch face saves field choices, the UTC offset and weather preferences. It replaces the rounded position and weather report instead of keeping a history. Select Garmin as the provider to stop requests and clear the position, report and retry information. To remove the key as well, clear the OpenWeatherMap API key field in Connect IQ, save and sync your watch.</p>
 <h3>Turn off OWM in MTB Iberia</h3>
 <p>Clear the key in the data field settings and save your changes. The reference time zone remains a preference. The field temporarily stores the rounded position and time of a pending request. The background task deletes the request when it reads it and discards requests more than 90 seconds old.</p>
