@@ -156,3 +156,9 @@ dialog.zoomed{background:#101618;width:100vw;height:100dvh;max-height:100dvh;bor
 @media(max-width:355px){.brand svg{display:none}.filters button{padding:8px 12px}.headline .meta{letter-spacing:.06em}.actions{gap:10px}.actions .cta{font-size:.9rem}.actions .state{font-size:.8rem;gap:6px}}
 @media(max-width:540px){.filters{width:100%;gap:2px;justify-content:space-between}.filters button{font-size:clamp(.72rem,3.25vw,.9rem);padding:9px 1.25vw}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#ritmo .raw:has(.comparison){border-radius:12px}
+#ritmo .magnify:has(.comparison){width:100%}
+#ritmo .magnify:has(.comparison) .lens{right:4px;bottom:4px;width:32px;height:32px}
+#ritmo.zoomed .magnify:has(.comparison){width:min(94vw,113dvh,1550px)}
+#ritmo .raw .comparison{display:block;width:100%;height:auto}
